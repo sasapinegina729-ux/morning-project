@@ -106,3 +106,29 @@
 .circle--terracotta::after {
   background-color: var(--accent-terracotta);
 }
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-top: 20px;
+  }
+  .hero__title {
+    font-size: 32px;
+  }
+  .hero__square {
+    aspect-ratio: 16 / 9;
+    padding: 24px;
+  }
+  .hero__number {
+    font-size: 48px;
+  }
+  .hero__actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .circle {
+    width: 100px;
+    height: 70px;
+  }
+}
